@@ -1,0 +1,7 @@
+package PROYECTOPOKEDEX.Repositorio;
+
+import PROYECTOPOKEDEX.Entidades.Pokemon;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface PokemonRepositorio extends JpaRepository<Pokemon, Long> {
+}

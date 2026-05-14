@@ -1,0 +1,372 @@
+{
+	"info": {
+		"name": "Pokedex API",
+		"description": "Colección de Postman para probar la API de Pokedex de 1º de DAM.",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Pokemon",
+			"item": [
+				{
+					"name": "GET ALL (-1-)",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/pokemon",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"pokemon"
+							]
+						}
+					}
+				},
+				{
+					"name": "GET BY ID (-1-)",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/pokemon/1",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"pokemon",
+								"1"
+							]
+						}
+					}
+				},
+				{
+					"name": "POST (-1-)",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"nombre\": \"Bulbasaur\",\n    \"nivel\": 5,\n    \"habilidad\": \"Espesura\"\n}"
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/pokemon",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"pokemon"
+							]
+						}
+					}
+				},
+				{
+					"name": "PUT (-1-)",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"nombre\": \"Pikachu\",\n    \"nivel\": 25,\n    \"habilidad\": \"Electricidad Estática\"\n}"
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/pokemon/1",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"pokemon",
+								"1"
+							]
+						}
+					}
+				},
+				{
+					"name": "DELETE (-1-)",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/pokemon/1",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"pokemon",
+								"1"
+							]
+						}
+					}
+				}
+			]
+		},
+		{
+			"name": "Tipo",
+			"item": [
+				{
+					"name": "GET ALL (-2-)",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/tipos",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"tipos"
+							]
+						}
+					}
+				},
+				{
+					"name": "GET BY ID (-2-)",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/tipos/1",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"tipos",
+								"1"
+							]
+						}
+					}
+				},
+				{
+					"name": "POST (-2-)",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"nombre\": \"Agua\",\n    \"descripcion\": \"Ataques de tipo agua muy eficaces contra fuego\"\n}"
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/tipos",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"tipos"
+							]
+						}
+					}
+				},
+				{
+					"name": "PUT (-2-)",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"nombre\": \"Eléctrico\",\n    \"descripcion\": \"Ataques rápidos y muy fuertes contra los tipo volador\"\n}"
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/tipos/1",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"tipos",
+								"1"
+							]
+						}
+					}
+				},
+				{
+					"name": "DELETE (-2-)",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/tipos/1",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"tipos",
+								"1"
+							]
+						}
+					}
+				}
+			]
+		},
+		{
+			"name": "Entrenador",
+			"item": [
+				{
+					"name": "GET ALL (-3-)",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/entrenadores",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"entrenadores"
+							]
+						}
+					}
+				},
+				{
+					"name": "GET BY ID (-3-)",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/entrenadores/1",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"entrenadores",
+								"1"
+							]
+						}
+					}
+				},
+				{
+					"name": "POST (-3-)",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"nombre\": \"Misty\",\n    \"edad\": 10,\n    \"ciudad\": \"Ciudad Celeste\"\n}"
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/entrenadores",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"entrenadores"
+							]
+						}
+					}
+				},
+				{
+					"name": "PUT (-3-)",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"nombre\": \"Ash Ketchum\",\n    \"edad\": 11,\n    \"ciudad\": \"Pueblo Paleta\"\n}"
+						},
+						"url": {
+							"raw": "http://localhost:8080/api/entrenadores/1",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"entrenadores",
+								"1"
+							]
+						}
+					}
+				},
+				{
+					"name": "DELETE (-3-)",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:8080/api/entrenadores/1",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"entrenadores",
+								"1"
+							]
+						}
+					}
+				}
+			]
+		}
+	]
+}
